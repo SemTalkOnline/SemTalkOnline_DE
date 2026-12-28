@@ -37,3 +37,7 @@ Grundsätzlich liest man Geschäftspozesse von links nach rechts. Demgemäß beg
 Auf eine Aufgabe kann ein Gateway folgen, das mit einer Abfrage verbunden ist. Je nachdem, wie die Abfrage ausfällt (meistens "Ja" / "Nein"), wird dann
 der Ablauf im Prozess fortgesetzt.<BR>
 Der gesamte Prozessablauf ist in einer so genannten Swimlane eingebettet, damit zum Ausdruck gebracht werden kann, welche Rolle die einzelnen Aufgaben erledigt. Im obigen Beispiel stellen wir uns einen Softwaretester vor, der eine Reihe von Tests durchführen soll.
+
+## Agentic Workflows
+
+In BPMN-Prozessen können Aufgaben als Agenten, Benutzer, Skripte oder Webservices ausgeführt werden. Eine Schritt-für-Schritt-Anleitung finden Sie im [Tutorial: Agentic Workflows](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows).
