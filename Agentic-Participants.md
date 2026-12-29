@@ -87,3 +87,7 @@ Mögliche Agentic Participants:
 * **Antwort-Agent**: formuliert die finale Antwort für den Benutzer.
 
 Der Hauptagent entscheidet, welche Participants benötigt werden. Die BPMN-Prozesse innerhalb der Participants liefern die deterministischen Schritte, Datenabrufe und Prüfpunkte.
+
+---
+
+[← Workflow testen und debuggen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-debuggen) | [Zurück zur Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Agentic Workflows mit KI erzeugen →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-mit-KI-erstellen)

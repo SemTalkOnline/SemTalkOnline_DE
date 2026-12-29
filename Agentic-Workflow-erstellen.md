@@ -77,6 +77,12 @@ Die Variablen sollten sprechende Namen erhalten, zum Beispiel `thema`, `entwurf`
 
 Die Eingabevariablen werden dem Agenten als benannte Daten mitgegeben. Ausgabevariablen werden zur weiteren Verwendung im Prozess gespeichert.
 
+Im Prompt Template können diese Eingaben mit LangChain-ChatPromptTemplate-Platzhaltern verwendet werden, zum Beispiel `{thema}` oder `{kundendaten.name}`. Ordnen Sie die entsprechende Variable als Eingabe zu. Unbekannte Platzhalter bleiben im gerenderten Prompt erhalten.
+
 ## Weiter
 
 Im nächsten Schritt konfigurieren Sie [den Prompt, das Modell und die Tools der agentischen Aufgabe](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentische-Aufgaben-konfigurieren).
+
+---
+
+[← Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Agentische Aufgaben konfigurieren →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentische-Aufgaben-konfigurieren)

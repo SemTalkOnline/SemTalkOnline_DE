@@ -115,3 +115,7 @@ Die Laufzeit unterstützt je nach Backend-Konfiguration verschiedene Datenbank- 
 * HTTP-Webservices.
 
 Vergeben Sie nur die Berechtigungen, die der jeweilige Workflow tatsächlich benötigt.
+
+---
+
+[← Variablen, Objekte und Entscheidungen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Variablen-und-Entscheidungen) | [Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Workflow testen und debuggen →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-debuggen)

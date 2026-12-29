@@ -193,7 +193,14 @@ Bei `in` und `not in` wird der zweite Wert als Liste mit Semikolon-Trennzeichen 
 
 ### Operatornamen, die nicht ausgewertet werden
 
-Die Laufzeitkonfiguration kennt zusätzlich folgende Namen: `is`, `is not`, `like`, `not like`, `startswith` und `endswith`. Diese Namen sind derzeit nicht als Auswertungszweige in `gatewayConditions.ts` implementiert und sollten deshalb in aktiven Gateway-Bedingungen nicht verwendet werden.
+Die Laufzeitkonfiguration kennt zusätzlich folgende Namen: `like`, `not like`, `startswith` und `endswith`. Diese Namen sind derzeit nicht als Auswertungszweige in `gatewayConditions.ts` implementiert und sollten deshalb in aktiven Gateway-Bedingungen nicht verwendet werden.
+
+Die Operatoren `is` und `is not` sind für SemTalk-Objekte vorgesehen. Da es beim SemTalk-Workflow keine Laufzeitinstanzen klassischer SemTalk-Typen gibt, vergleichen sie den Wert der Objekt-Eigenschaft `type` mit dem Vergleichswert:
+
+* `objekt is Bericht` prüft `objekt.type == "Bericht"`.
+* `objekt is not Bericht` prüft `objekt.type != "Bericht"`.
+
+`is` und `is not` sind daher in der Laufzeit noch zu implementieren und sollten bis dahin nicht in aktiven Gateway-Bedingungen verwendet werden.
 
 Ein Default- oder bedingungsloser Pfad kann verwendet werden, falls keine Bedingung zutrifft.
 
@@ -235,3 +242,7 @@ Die Liste wird über die Eingabevariable `elems` übergeben. In der Schleife ent
 Bei Schleifen sollte zusätzlich eine Abbruchbedingung angegeben werden. Dadurch endet die Schleife auch dann kontrolliert, wenn kein weiteres Element verarbeitet werden soll oder ein Fehlerfall auftritt.
 
 ![Unterprozesse und Schleifen konfigurieren](./images/Agentic-Workflows/21-unterprozesse.png)
+
+---
+
+[← Agentische Aufgaben konfigurieren](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentische-Aufgaben-konfigurieren) | [Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Dialoge und Webservices →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Dialoge-und-Webservices)

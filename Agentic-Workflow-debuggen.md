@@ -130,3 +130,7 @@ Wenn ein Agent unerwartete Ergebnisse liefert:
 4. Prüfen Sie, ob alle benötigten Ausgaben bei **Outputs** definiert sind.
 5. Prüfen Sie im Bereich **Ereignisse**, ob ein Tool oder ein Kontext falsch aufgerufen wurde.
 6. Prüfen Sie Gateway-Bedingungen und Schleifenbedingungen.
+
+---
+
+[← Dialoge und Webservices](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Dialoge-und-Webservices) | [Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Agentic Participants und Unterprozesse →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Participants)

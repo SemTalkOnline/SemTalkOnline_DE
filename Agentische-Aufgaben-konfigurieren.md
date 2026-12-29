@@ -13,14 +13,30 @@ Schreiben Sie die Anweisung direkt und handlungsorientiert. Verwenden Sie die Na
 Zum Beispiel:
 
 ```text
-Erstelle einen kurzen Witz zum Thema aus der Eingabevariable thema.
-Berücksichtige den Namen in der Variable zielsprache.
+Erstelle einen kurzen Witz zum Thema {thema}.
+Berücksichtige die Sprache {zielsprache}.
 Gib die Antwort in finalAnswer zurück.
 ```
 
-Das Prompt Template enthält keine automatische Platzhalter-Ersetzung wie `{{variable}}`. Der Workflow-Engine übermittelt jede in **Inputs** der Aufgabe ausgewählte Variable als benannten Wert zusammen mit der Anweisung an das Modell.
+Das Prompt Template wird mit einer LangChain `ChatPromptTemplate` gerendert. Platzhalter werden in geschweiften Klammern geschrieben:
 
-Schreiben Sie daher keine Prompts, die nur auf Platzhalter wie `{{thema}}` vertrauen. Nennen Sie stattdessen die genaue Variable und legen Sie fest, wie mit fehlenden oder leeren Werten umgegangen wird.
+* `{thema}` ersetzt eine ausgewählte Eingabevariable.
+* `{customer.name}` liest den Wert `name` aus dem Prozessobjekt `customer`.
+* Unbekannte Platzhalter bleiben unverändert stehen, zum Beispiel bleibt `{unbekannt}` im gerenderten Text erhalten.
+
+Beispiel:
+
+```text
+Hallo {customer.name}, Ihre Bestellung {orderId} hat den Status {status}.
+```
+
+Wenn `customer.name` und `orderId` gesetzt sind, `status` aber nicht, wird daraus:
+
+```text
+Hallo Ada, Ihre Bestellung 42 hat den Status {status}.
+```
+
+Wählen Sie in **Inputs** nur die Variablen aus, die der Platzhalter tatsächlich benötigt. Ein Platzhalter wird nie aus einer Variablen ersetzt, die der Aufgabe nicht als Eingabe zugeordnet ist. Legen Sie zusätzlich fest, wie mit einem erhaltenen unbekannten Platzhalter oder einem leeren Wert umgegangen wird.
 
 ## System Prompt
 
@@ -105,7 +121,6 @@ Prüfen Sie, ob der Schlüssel für die Berechtigung für das gewünschte Modell
 
 ![Agentic Key konfigurieren](./images/Agentic-Workflows/09-agentic-key.png)
 
-
 ## RAG
 
 Mit **RAG** bestimmen Sie, welche Wissensquelle als Kontext verwendet wird.
@@ -113,8 +128,6 @@ Mit **RAG** bestimmen Sie, welche Wissensquelle als Kontext verwendet wird.
 Mögliche Quellen sind:
 
 * Vector Search mit einem Dokumentkontext,
-* ein Wissensgraph,
-* ein BPMN-Prozessmodell,
 * ein SemTalk-Modell als Kontext.
 
 Die gefundenen Informationen werden als zusätzlicher Kontextblock an die Agentenanweisung angefügt.
@@ -148,3 +161,6 @@ Mit **Website** können Sie eine Website oder ein Video erfassen. Daraus wird ei
 
 Über **TestDrive** testen Sie eine Suchanfrage und prüfen, ob die Datenquelle die erwarteten Inhalte findet.
 
+---
+
+[← Erster Agentic Workflow](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-erstellen) | [Tutorialübersicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Tutorial-Agentic-Workflows) | [Nächster Schritt: Variablen, Objekte und Entscheidungen →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Variablen-und-Entscheidungen)
