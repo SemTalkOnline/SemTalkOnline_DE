@@ -35,21 +35,19 @@ Das neue Diagramm steht nun zur Modellierung bereit.
 
 # Diagrammseiten
 
-Um alle existierenden Diagramme zu sehen, kann das Seiten-Tool benutzt werden. Dort sind alle Diagramme aufgelistet, und der Modellierer kann darüber die Diagramme wechseln.
-![DiagrammSeiten](./images/Diagramme/diagramme_bearbeiten1.png)
-
-Falls das Seiten-Tool nicht sichtbar ist, muss es über den Menüeintrag "Ansicht" --> "Seite" aktiviert werden.
-![DiagrammSeiteAktivieren](./images/Diagramme/diagramme_bearbeiten2.png)
-
+Um alle existierenden Diagramme zu sehen, kann das Explorer-Tool benutzt werden. <BR>
+![DiagrammSeiten](./images/Diagramme/diagramme_explorer.png)
+<BR>
+Nach Klick auf "Diagramme" erhält der Anwender eine Baumstruktur, in der alle Diagramme aufgelistet sind. Der Modellierer kann darüber die Diagramme wechseln.
 # Diagramme bearbeiten
 
 Auch Diagramme haben Eigenschaften, die von einem Administrator bearbeitet oder Informationen die angezeigt werden können.
 Über den Menüeintrag "Diagramm" --> "Eigenschaften" lässt sich der Dialog öffnen.
 
-![DiagrammEigenschaften](./images/Diagramme/diagrammseiten1.png)
+![DiagrammEigenschaften](./images/Diagramme/diagramme_bearbeiten1.png)
 
 Der Diagrammname kann dort geändert werden. Aber auch andere Attribute wie Übersetzungen des Diagrammnamens können angelegt werden. Des Weiteren können Audit-Informationen (wer hat das Diagramm angelegt oder bearbeitet) eingesehen werden.
 
-![DiagrammEigenschaften2](./images/Diagramme/diagrammseiten2.png)
+![DiagrammEigenschaften2](./images/Diagramme/diagrammseiten1.png)
 
 
