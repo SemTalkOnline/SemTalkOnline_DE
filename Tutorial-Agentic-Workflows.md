@@ -12,6 +12,8 @@ Die hier beschriebenen Möglichkeiten gehören zur BPMN-Modellierung in SemTalk 
 4. [Human-in-the-Loop und Webservices](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Dialoge-und-Webservices)
 5. [Workflow testen und debuggen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-debuggen)
 6. [Agentic Participants und Unterprozesse](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Participants)
+7. [Agentic Workflows mit KI erzeugen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-mit-KI-erstellen)
+8. [Geschäftsprozesse mit KI-Agenten ausführen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Geschaeftsprozesse-mit-KI-Agenten-ausfuehren)
 
 ## In drei Minuten
 
@@ -34,3 +36,7 @@ In den folgenden Seiten bauen Sie einen einfachen Agent-Workflow auf. Die Beispi
 <hr>
 
 **Hinweis:** Die tatsächliche Qualität der Antworten hängt vom gewählten Modell ab. Ohne zusätzliche Provider- und Modellangaben wird standardmäßig das kostengünstige Modell `openai/gpt-5.4-nano` verwendet.
+
+---
+
+[Erster Schritt: Agentic Workflow erstellen →](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Agentic-Workflow-erstellen)
